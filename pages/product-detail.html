@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laptop Details – SmartTech Refurbished Laptops</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo"><div class="logo-icon">💻</div>SmartTech</a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../products.html" class="active">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="https://wa.me/919445883798" target="_blank" class="nav-whatsapp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../index.html">🏠 Home</a>
+    <a href="../products.html">💻 Products</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="contact.html">📞 Contact</a>
+    <a href="admin.html">⚙️ Admin</a>
+    <a href="https://wa.me/919445883798" target="_blank">💬 WhatsApp Us</a>
+  </div>
+</nav>
+
+<!-- PRODUCT DETAIL -->
+<div style="padding-top:var(--nav-h)">
+  <div class="product-detail">
+    <div class="container">
+      <!-- Breadcrumb -->
+      <p class="detail-breadcrumb"><a href="../index.html">Home</a> › <a href="../products.html">Products</a> › <span id="detailBrand">Laptop</span> <span id="detailModel"></span></p>
+
+      <div class="detail-grid">
+        <!-- Images -->
+        <div class="detail-images">
+          <div class="main-image" id="mainImageWrap">
+            <div style="font-size:7rem;display:flex;align-items:center;justify-content:center;height:380px">💻</div>
+          </div>
+          <div class="thumb-row" id="thumbRow"></div>
+        </div>
+
+        <!-- Info -->
+        <div class="detail-info">
+          <div class="detail-grade" id="gradeLabel">
+            ✅ Grade A – Excellent Condition
+          </div>
+          <p class="detail-brand" id="detailBrandLabel">Brand</p>
+          <h1 class="detail-title" id="detailTitle">Laptop Model</h1>
+
+          <div class="detail-price-wrap">
+            <span class="detail-price" id="detailPrice">₹0</span>
+            <span class="detail-price-old" id="detailOldPrice">₹0</span>
+            <span class="detail-save" id="detailSave">Save 0%</span>
+          </div>
+
+          <div class="warranty-badge">
+            🛡️ <span><strong id="detailWarranty">6 Months</strong> Warranty Included · Free Technical Support</span>
+          </div>
+
+          <!-- Spec tabs -->
+          <div class="spec-tabs">
+            <button class="spec-tab active" onclick="switchTab('specs', this)">Full Specs</button>
+            <button class="spec-tab" onclick="switchTab('warranty', this)">Warranty</button>
+            <button class="spec-tab" onclick="switchTab('condition', this)">Condition</button>
+          </div>
+
+          <!-- Specs -->
+          <div id="tabSpecs">
+            <div class="spec-table" id="specTable"></div>
+          </div>
+
+          <div id="tabWarranty" style="display:none">
+            <div class="spec-table">
+              <div class="spec-row"><div class="spec-key">Duration</div><div class="spec-val">6 Months from purchase date</div></div>
+              <div class="spec-row"><div class="spec-key">Coverage</div><div class="spec-val">Hardware defects, motherboard, RAM, storage failures</div></div>
+              <div class="spec-row"><div class="spec-key">Not Covered</div><div class="spec-val">Physical damage, liquid damage, software issues</div></div>
+              <div class="spec-row"><div class="spec-key">Support</div><div class="spec-val">WhatsApp & phone support during warranty period</div></div>
+              <div class="spec-row"><div class="spec-key">Service</div><div class="spec-val">Doorstep pickup & drop for warranty repairs</div></div>
+            </div>
+          </div>
+
+          <div id="tabCondition" style="display:none">
+            <div class="spec-table">
+              <div class="spec-row"><div class="spec-key">Grade A</div><div class="spec-val">Like new. Minimal to no cosmetic marks. All ports working.</div></div>
+              <div class="spec-row"><div class="spec-key">Grade B</div><div class="spec-val">Good condition. Minor cosmetic scratches. All functions working.</div></div>
+              <div class="spec-row"><div class="spec-key">Grade C</div><div class="spec-val">Fair condition. Visible wear marks but fully functional.</div></div>
+              <div class="spec-row"><div class="spec-key">Testing</div><div class="spec-val">25-point quality check by certified technicians.</div></div>
+            </div>
+          </div>
+
+          <!-- Actions -->
+          <div class="detail-actions" style="margin-top:1.5rem">
+            <a href="#" class="btn btn-primary btn-lg wa-link" onclick="event.preventDefault(); showToast('✅ Proceeding to purchase via WhatsApp...'); setTimeout(()=>window.open(this.href,'_blank'),800); this.href=getWhatsAppLink('I want to BUY '+document.getElementById(\'detailBrandLabel\').textContent+\' \'+document.getElementById(\'detailTitle\').textContent+\' at \'+document.getElementById(\'detailPrice\').textContent)">
+              🛒 Buy Now – Contact via WhatsApp
+            </a>
+            <a href="#" class="btn btn-whatsapp btn-lg wa-link" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chat on WhatsApp
+            </a>
+            <button class="btn btn-outline-dark btn-lg" onclick="openDemoModal()">
+              🏠 Book Free Home Demo
+            </button>
+          </div>
+
+          <!-- Trust chips -->
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;padding-top:0.5rem">
+            <span class="spec-chip">🛡️ 6 Month Warranty</span>
+            <span class="spec-chip">✅ Tested & Certified</span>
+            <span class="spec-chip">🚀 Fast Delivery</span>
+            <span class="spec-chip">💬 24/7 Support</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RELATED PRODUCTS -->
+      <div style="margin-top:4rem">
+        <h2 style="margin-bottom:1.5rem">You Might Also Like</h2>
+        <div class="products-grid" id="relatedGrid"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><div class="logo-icon">💻</div>SmartTech</div>
+        <p>Your trusted source for quality refurbished laptops. Tested, certified, and backed by a 6-month warranty.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <a href="../index.html">Home</a>
+        <a href="../products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Brands</h5>
+        <a href="../products.html">Dell</a>
+        <a href="../products.html">HP</a>
+        <a href="../products.html">Lenovo</a>
+        <a href="../products.html">Apple</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <div class="footer-contact-item"><span>📞</span><span>+91 94458 83798</span></div>
+        <div class="footer-contact-item"><span>✉️</span><span>info@smarttechlaptops.in</span></div>
+        <div class="footer-contact-item"><span>📍</span><span>Chennai, Tamil Nadu</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 SmartTech Refurbished Laptops. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919445883798" target="_blank" class="whatsapp-float">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="float-text">Chat with us</span>
+</a>
+
+<!-- DEMO MODAL -->
+<div class="modal-overlay" id="demoModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>🏠 Book Free Home Demo</h3>
+      <button class="modal-close" onclick="closeDemoModal()">✕</button>
+    </div>
+    <p style="color:var(--gray-600);font-size:0.88rem;margin-bottom:1.5rem">Book a free home demo for: <strong id="demoLaptopName">this laptop</strong></p>
+    <div class="form-group"><label>Your Name *</label><input type="text" id="demoName" placeholder="Full name"></div>
+    <div class="form-group"><label>Phone Number *</label><input type="tel" id="demoPhone" placeholder="+91 XXXXX XXXXX"></div>
+    <div class="form-group"><label>Preferred Time</label>
+      <select id="demoTime"><option>Morning (9AM–12PM)</option><option>Afternoon (12PM–4PM)</option><option>Evening (4PM–7PM)</option></select>
+    </div>
+    <div class="form-group"><label>Your Area / Location</label><input type="text" id="demoLocation" placeholder="e.g. Anna Nagar, Chennai"></div>
+    <button class="btn btn-whatsapp" style="width:100%;justify-content:center" onclick="submitDemoForm()">✅ Confirm via WhatsApp</button>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/main.js"></script>
+<script>
+function switchTab(tab, btn) {
+  document.querySelectorAll('.spec-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tabSpecs').style.display = tab === 'specs' ? 'block' : 'none';
+  document.getElementById('tabWarranty').style.display = tab === 'warranty' ? 'block' : 'none';
+  document.getElementById('tabCondition').style.display = tab === 'condition' ? 'block' : 'none';
+}
+</script>
+</body>
+</html>
